@@ -24,4 +24,4 @@ This project aims to reduce electronic waste by identifying reusable components 
 
 Author
 
-Sathiyadharshini
+Mounika T
